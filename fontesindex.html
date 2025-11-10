@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício de Web Fontes</title>
+    
+    <!-- Este bloco de estilo carrega e aplica as fontes web -->
+    <style>
+        /* * Roteiro: 
+         * 1. Baixar fontes (Simulado pelo @import do Google Fonts)
+         * 2. Salvar fontes (Simulado pela URL externa)
+         * 3. Inserir código HTML básico e parágrafos
+         * 4. Atribuir seletores (Classes .paragrafo-serif e .paragrafo-sans)
+         * 5. Criar @font-face (O Google Fonts já faz isso internamente, mas para 
+         * demonstrar, usamos o @import para carregar as fontes e as aplicamos abaixo.)
+         */
+
+        /* Importa as fontes Lora e Oswald do Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+
+        /* Estilos básicos para o corpo da página */
+        body {
+            font-family: 'Inter', sans-serif; /* Fonte de fallback */
+            background-color: #f4f7f9;
+            color: #1a1a1a;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #3b82f6; /* Cor primária */
+            margin-bottom: 30px;
+            font-size: 2rem;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 10px;
+        }
+
+        /* ------------------------------------------------ */
+        /* Aplicação da Primeira Web Fonte: Lora (Serif) */
+        /* ------------------------------------------------ */
+        .paragrafo-serif {
+            /* Atribui a fonte Lora ao primeiro bloco de parágrafo */
+            font-family: 'Lora', serif; 
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #333333;
+            padding: 20px;
+            border-left: 5px solid #10b981; /* Cor de destaque verde */
+            background-color: #f0fff4;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        /* ------------------------------------------------ */
+        /* Aplicação da Segunda Web Fonte: Oswald (Sans-serif) */
+        /* ------------------------------------------------ */
+        .paragrafo-sans {
+            /* Atribui a fonte Oswald ao segundo bloco de parágrafo */
+            font-family: 'Oswald', sans-serif; 
+            font-size: 1.2rem;
+            line-height: 1.4;
+            color: #4f46e5; /* Cor de destaque roxa */
+            text-transform: uppercase;
+            font-weight: 500;
+            padding: 20px;
+            text-align: center;
+            background-color: #eff6ff;
+            border: 2px dashed #4f46e5;
+            border-radius: 8px;
+        }
+
+        /* Media Query para Responsividade */
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .paragrafo-serif, .paragrafo-sans {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Demonstração de Web Fontes</h1>
+
+        <!-- Primeiro Parágrafo com o seletor .paragrafo-serif (Fonte Lora) -->
+        <p class="paragrafo-serif">
+            Este é o primeiro parágrafo de texto, e ele está estilizado com a fonte **Lora**, uma fonte com serifa clássica e elegante. As fontes Serif são tradicionalmente usadas em blocos de texto longos, como em livros e artigos, pois suas pequenas hastes (serifas) ajudam o olho a seguir a linha do texto, melhorando a legibilidade. Ela transmite um senso de sofisticação e tradição na tipografia digital.
+        </p>
+
+        <!-- Segundo Parágrafo com o seletor .paragrafo-sans (Fonte Oswald) -->
+        <p class="paragrafo-sans">
+            Este é o segundo bloco, usando a fonte **Oswald**. Diferente da anterior, Oswald é uma fonte Sans-serif (sem serifa), o que lhe confere um visual moderno, limpo e impactante. Fontes sans-serif como esta são frequentemente utilizadas para títulos, chamadas e interfaces de usuário devido à sua clareza e forte presença, funcionando muito bem em layouts responsivos.
+        </p>
+    </div>
+
+</body>
+</html>
